@@ -1,0 +1,52 @@
+# Security Lab Template
+
+# OS 固有
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# エディタ
+*.swp
+*.swo
+*~
+
+# 機密情報（絶対にコミットしない）
+*.pfx
+*.cer
+*.key
+*.pem
+secrets/
+!secrets/*.example
+credentials/
+*.credential
+*.secret
+
+# パスワード・接続文字列ファイル
+passwords.txt
+connection-strings.txt
+
+# VM スナップショット（JSON）
+secrets/vm-snapshots/
+
+# ISO / VHD（大容量ファイル）
+*.iso
+*.vhd
+*.vhdx
+*.avhdx
+
+# ログファイル
+*.log
+logs/
+
+# PowerShell セッション
+PSScriptAnalyzerResults.txt
+
+# Terraform（使用する場合）
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+
+# 一時ファイル
+tmp/
+temp/
